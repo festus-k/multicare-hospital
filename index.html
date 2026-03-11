@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multicare Hospital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body>
+
+    <nav>
+        <img src="img/1.png" alt="Multicare Logo" class="logo-img">
+        
+        <div class="nav-container">
+            <ul class="sidebar">
+                <li onclick="hideSidebar()"><a href="#"><span class="material-symbols-outlined">close</span></a></li>
+                <li><a href="#home" onclick="hideSidebar()">Home</a></li>
+                <li><a href="#about" onclick="hideSidebar()">About</a></li>
+                <li><a href="#services" onclick="hideSidebar()">Services</a></li>
+                <li><a href="#gallery" onclick="hideSidebar()">Gallery</a></li>
+                <li><a href="#contact" onclick="hideSidebar()">Contact</a></li>
+            </ul>
+
+            <ul>
+                <li class="hideOnMobile"><a href="#home" class="active">Home</a></li>
+                <li class="hideOnMobile"><a href="#about">About</a></li>
+                <li class="hideOnMobile"><a href="#services">Services</a></li>
+                <li class="hideOnMobile"><a href="#gallery">Gallery</a></li>
+                <li class="hideOnMobile"><a href="#contact">Contact</a></li>
+                <li class="menu-button" onclick="showSidebar()"><a href="#"><span class="material-symbols-outlined">menu</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="home" id="home">
+        <h2>Welcome to Multicare Hospital</h2>
+        <p>Your health is our priority. We provide quality healthcare services for the community.</p>
+        <a href="#contact" class="home-btn">Book Appointment</a>
+    </section>
+
+    <section class="about-desc" id="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Multicare Hospital provides professional medical services with experienced doctors and modern medical equipment. We are committed to delivering quality healthcare and ensuring the well-being of our patients.</p>
+            
+            <h2>Our Vision</h2>
+            <p>To become a leading healthcare provider that offers high-quality and affordable medical services to the community.</p>
+
+            <h2>Our Values</h2>
+            <ul class="values-list">
+                <li><strong>Compassion</strong> – We care for every patient with respect.</li>
+                <li><strong>Integrity</strong> – We provide honest and ethical medical services.</li>
+                <li><strong>Excellence</strong> – Highest standards in healthcare.</li>
+                <li><strong>Teamwork</strong> – Working together to serve you better.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="title">Our Services</h2>
+        <p class="subtitle">These are the specialized services we offer</p>
+
+        <div class="services-grid">
+            <div class="card">
+                <img src="img/card1.jpeg" alt="Cardiology">
+                <h3>Cardiology</h3>
+                <p>Diagnosis and treatment of heart and blood vessel diseases.</p>
+            </div>
+            <div class="card">
+                <img src="img/card2.jpeg" alt="Orthopedic">
+                <h3>Orthopedic Care</h3>
+                <p>Treatment for bone, joint, and muscle problems.</p>
+            </div>
+            <div class="card">
+                <img src="img/card3.jpeg" alt="Dermatology">
+                <h3>Dermatology</h3>
+                <p>Care for skin, hair, and nail conditions.</p>
+            </div>
+            <div class="card">
+                <img src="img/card4.jpeg" alt="Physical Therapy">
+                <h3>Physical Therapy</h3>
+                <p>Strength recovery after injuries or surgery.</p>
+            </div>
+            <div class="card">
+                <img src="img/card5.jpeg" alt="Geriatric">
+                <h3>Geriatric Care</h3>
+                <p>Specialized healthcare for elderly patients.</p>
+            </div>
+            <div class="card">
+                <img src="img/card6.jpeg" alt="Maternity">
+                <h3>Maternity</h3>
+                <p>Pregnancy check-ups, delivery, and post-birth care.</p>
+            </div>
+            <div class="card">
+                <img src="img/card7.jpeg" alt="Newborn">
+                <h3>Newborn Unit</h3>
+                <p>Special care for newborns requiring medical attention.</p>
+            </div>
+            <div class="card">
+                <img src="img/card8.jpeg" alt="Inpatient">
+                <h3>Inpatient</h3>
+                <p>Comprehensive care for patients staying at the hospital.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <h2>Hospital Gallery</h2>
+        <div class="gallery-container">
+            <img src="img/1.jpeg" alt="Hospital 1">
+            <img src="img/2.jpeg" alt="Hospital 2">
+            <img src="img/3.jpeg" alt="Hospital 3">
+            <img src="img/4.jpeg" alt="Hospital 4">
+            <img src="img/5.jpeg" alt="Hospital 5">
+            <img src="img/6.jpeg" alt="Hospital 6">
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="title">Contact Us</h2>
+        <p>Book a medical appointment today.</p>
+        
+        <form>
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name" required>
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+            <label>Message</label>
+            <textarea rows="4" placeholder="How can we help?"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p><a href="mailto:info@multicare.co.ke">info@multicare.co.ke</a> | +254 712 345 678</p>
+        <p>© 2026 Multicare Hospital</p>
+    </footer>
+
+    <script>
+        function showSidebar() { document.querySelector('.sidebar').style.display = 'flex'; }
+        function hideSidebar() { document.querySelector('.sidebar').style.display = 'none'; }
+    </script>
+</body>
+</html>
